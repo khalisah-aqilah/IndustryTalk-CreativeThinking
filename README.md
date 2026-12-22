@@ -1,4 +1,2 @@
 # Industry Talk: Creative Thinking
-hai saya di sini
-sjdjhjfhijhfhhfbh
-njdvjjnjndijefjerijhrhghjxkjjn
+sekarang saya tengah cuba try test benda ni
