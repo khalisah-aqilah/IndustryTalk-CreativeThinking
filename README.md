@@ -1,1 +1,1 @@
-# IndustryTalk-CreativeThinking
+# Industry Talk: Creative Thinking
